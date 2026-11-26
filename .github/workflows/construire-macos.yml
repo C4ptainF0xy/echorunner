@@ -362,6 +362,7 @@ jobs:
         # toujours une boite de dialogue que personne ne voit.
         env:
           DEBUG: electron-builder
+          VITE_KLIPY_APP_KEY: ${{ secrets.KLIPY_APP_KEY }}
         run: |
           set -u
 
